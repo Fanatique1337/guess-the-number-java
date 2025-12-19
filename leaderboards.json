@@ -1,0 +1,30 @@
+{
+    "difficulties": {
+        "easy": {
+            "1": {
+                "name": "Pavlin",
+                "guesses": 2
+            }
+        },
+        "medium": {
+            "1": {
+                "name": "Alice",
+                "guesses": 8
+            },
+            "2": {
+                "name": "Bob",
+                "guesses": 9
+            }
+        },
+        "hard": {
+            "1": {
+                "name": "Georgi",
+                "guesses": 10
+            },
+            "2": {
+                "name": "Charlie",
+                "guesses": 20
+            }
+        }
+    }
+}
